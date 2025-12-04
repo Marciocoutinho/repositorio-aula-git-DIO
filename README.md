@@ -1,2 +1,4 @@
-# repositorio-aula-git-DIO
+# Repositorio Aula Git DIO
+
 Repositório de testes de autenticação
+
